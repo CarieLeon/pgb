@@ -1,3 +1,4 @@
+window.__pgbJS=1;
 /* Consentement, GTM, formulaires HubSpot, hero vidéo, vidéos verticales, WhatsApp.
    Aucun contenu de page ne dépend de ce fichier. */
 (function () {
@@ -155,6 +156,7 @@
       if (el.matches('li, img, figure')) el.style.setProperty('--d', (n % 6) * 80 + 'ms');
       el.classList.add('reveal');
       io.observe(el);
+      setTimeout(function(){el.classList.add('is-visible')},3000);
     });
   }
 

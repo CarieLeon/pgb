@@ -36,7 +36,7 @@ export function rendre(p, pages) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__pgbJS)document.documentElement.classList.remove('js')},3000)</script>
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
 <meta name="robots" content="${p.index === false ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}">
@@ -60,9 +60,9 @@ ${p.id === '404' ? '' : `<link rel="canonical" href="${abs(p.url)}">\n`}${hrefla
 <link rel="apple-touch-icon" href="/assets/img/favicon-pgbs-300.png">
 <link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
-${p.id === 'home' ? '<link rel="preload" as="image" href="/assets/video/hero-poster.jpg" imagesrcset="/assets/video/hero-poster-800.jpg 800w, /assets/video/hero-poster.jpg 1280w" imagesizes="100vw" fetchpriority="high">\n' : ''}<link rel="stylesheet" href="/assets/css/style.css?v=20261231c">
-<script src="/assets/js/site.js?v=20261231c" defer></script>
-<script src="/assets/js/whatsapp-chat.js?v=20261231c" defer></script>
+${p.id === 'home' ? '<link rel="preload" as="image" href="/assets/video/hero-poster.jpg" imagesrcset="/assets/video/hero-poster-800.jpg 800w, /assets/video/hero-poster.jpg 1280w" imagesizes="100vw" fetchpriority="high">\n' : ''}<link rel="stylesheet" href="/assets/css/style.css?v=20261231d">
+<script src="/assets/js/site.js?v=20261231d" defer></script>
+<script src="/assets/js/whatsapp-chat.js?v=20261231d" defer></script>
 <script type="application/ld+json">${JSON.stringify(schema(p, pages, fil)).replace(/</g, '\\u003c')}</script>
 </head>
 <body class="page-${p.id} lang-${l}" data-gtm="${E.gtm}" data-hs-portal="${E.hubspot.portalId}" data-hs-region="${E.hubspot.region}">
