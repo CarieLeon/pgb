@@ -606,3 +606,85 @@ main,section,figure,table,img,video{max-width:100%}
   footer nav ul{grid-template-columns:1fr}
   .temoignages .temoignage{max-width:100%}
 }
+
+/* --- Refonte DA artifact 31/12/2026 soir (retour Mael : « fond bleu ») ---
+   Référence : prévisualisation Muse. Fond crème, grandes sections bleu
+   nuit pleine largeur alternées, hero plein écran texte en surimpression,
+   bande chiffres navy, cartes papier liseré doré, rayons 4px, boutons
+   rectangulaires. SEO/contenu/URLs inchangés, JS progressif. */
+:root{--navy:#103856;--navy-deep:#0a2740;--navy-ink:#071c2e;--gold:#c7a86b;--cream:#faf7f1;--paper:#fffdf9}
+body{background:var(--cream);font-size:1rem;line-height:1.65}
+.bandeau{background:var(--gold);padding:.62rem 1rem}
+.entete{background:var(--navy);padding:.85rem clamp(1rem,4vw,2.5rem)}
+.bouton{border-radius:3px;padding:.78rem 1.45rem;border:1.5px solid var(--gold)}
+.bouton-contour{color:var(--gold)}
+main{max-width:1180px;padding:0 20px 0}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--dore-fonce);margin:0 0 14px}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin-top:0}
+h2::before{width:64px;height:3px;margin-bottom:26px}
+.corps>p:first-of-type{font-size:1.08rem;color:#4d5c6a}
+.corps>p:first-of-type::first-letter{font-size:1em;float:none;padding:0;color:inherit;font-family:inherit}
+/* Hero home plein écran comme artifact */
+.hero-plein{position:relative;width:100vw;margin-left:calc(50% - 50vw);min-height:82vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy-ink)}
+.hero-plein .hero-video{position:absolute;inset:0;width:100%;height:100%;max-height:none;aspect-ratio:auto;margin:0}
+.hero-plein .hero-video::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,28,46,.25),rgba(7,28,46,.55) 55%,rgba(7,28,46,.88))}
+.hero-plein .hero-video img,.hero-plein .hero-video video{object-position:center 30%}
+.hero-sur{position:relative;z-index:2;width:100%;max-width:1180px;margin:0 auto;padding:120px 20px 72px}
+.hero-sur .eyebrow{color:var(--gold)}
+.hero-sur h1{color:#fff;font-size:clamp(2.3rem,6vw,4.2rem);max-width:880px;margin:0 0 20px}
+.hero-sur h1::after{margin-top:28px;width:64px}
+.hero-accroche{max-width:640px;color:#e8eff5;font-size:1.08rem}
+.hero-note{display:inline-block;margin-top:26px;background:rgba(7,28,46,.72);border:1px solid rgba(199,168,107,.65);color:#f3e5c3;border-radius:3px;padding:9px 14px;font-size:.84rem}
+.hero-video-pause{z-index:3}
+/* Hero pages internes : bande bleu nuit pleine largeur */
+.hero-page{width:100vw;margin-left:calc(50% - 50vw);background:linear-gradient(180deg,var(--navy),var(--navy-deep));color:#fff;padding:64px max(20px,calc(50vw - 570px)) 56px;margin-bottom:8px}
+.hero-page .eyebrow{color:var(--gold)}
+.hero-page h1{color:#fff;max-width:880px;margin:0}
+.fil-ariane{padding-top:1.2rem}
+/* Bande chiffres navy pleine largeur */
+.chiffres{width:100vw;margin:0 0 0 calc(50% - 50vw);background:var(--navy);border:0;border-radius:0;box-shadow:none;gap:0}
+.chiffres li{background:var(--navy);border-left:1px solid rgba(199,168,107,.35);padding:38px 26px;text-align:left}
+.chiffres li:first-child{border-left:0}
+.chiffres strong{color:var(--gold);font-size:2.3rem}
+.chiffres span{color:#d7e2ec}
+.marquee{margin-top:0;background:var(--navy-ink)}
+/* Sections pleine largeur alternées, comme artifact */
+.corps>section{padding:72px max(20px,calc(50vw - 570px));margin:0 calc(50% - 50vw);width:100vw;border-radius:0;border:0;background:transparent}
+.page-home .corps>section:nth-of-type(even):not(.cta){background:transparent;border:0;border-radius:0;padding:72px max(20px,calc(50vw - 570px));margin:0 calc(50% - 50vw)}
+.corps>section:nth-of-type(3),.corps>section:nth-of-type(6),.corps>section:nth-of-type(9){background:var(--navy);color:#e8eff5}
+.corps>section:nth-of-type(3) h2,.corps>section:nth-of-type(6) h2,.corps>section:nth-of-type(9) h2{color:#fff}
+.corps>section:nth-of-type(3) p,.corps>section:nth-of-type(6) p,.corps>section:nth-of-type(9) p{color:#d7e2ec}
+.corps>section:nth-of-type(3) a,.corps>section:nth-of-type(6) a,.corps>section:nth-of-type(9) a{color:var(--gold)}
+.corps>section:nth-of-type(3) .equipements li,.corps>section:nth-of-type(6) .equipements li{background:rgba(255,255,255,.06);border:1px solid rgba(199,168,107,.45);color:#d7e2ec}
+.corps>section:nth-of-type(3) .equipements strong{color:#fff}
+.corps>section:nth-of-type(4),.corps>section:nth-of-type(7),.corps>section:nth-of-type(10){background:var(--paper)}
+/* Cartes papier liseré doré, rayon 4px artifact */
+.equipements li,.temoignages figure,.sommaire,.suite a,.formulaire{background:var(--paper);border:1px solid var(--ligne);border-radius:4px}
+.equipements li{border-top:4px solid var(--gold);padding:30px}
+.temoignages figure{border-radius:12px}
+.suite{background:transparent;padding:72px 0}
+.suite a{border-top:4px solid var(--gold);padding:1.2rem 3rem 1.2rem 1.4rem}
+.cta{border-radius:4px;background:var(--navy);margin:0 calc(50% - 50vw);width:100vw;padding:72px max(20px,calc(50vw - 570px))}
+.cta a{border-radius:3px}
+table{border-radius:4px}
+.table-scroll{border-radius:4px}
+.corps img{border-radius:4px}
+.galerie img{border-radius:4px;aspect-ratio:4/5;object-position:center 22%}
+blockquote{background:var(--paper);border-radius:0 4px 4px 0}
+footer{background:var(--navy-ink);padding:56px clamp(1rem,4vw,2.5rem) 40px}
+.maj-date{padding:1.4rem 0 2.6rem}
+@media(max-width:860px){.chiffres{grid-template-columns:1fr 1fr}.chiffres li{border-top:1px solid rgba(199,168,107,.35)}}
+@media(max-width:720px){
+  main{padding:0 16px}
+  .hero-plein{min-height:72vh;margin-left:-16px;width:calc(100% + 32px)}
+  .hero-sur{padding:90px 20px 52px}
+  .hero-cta .bouton{flex:1 1 100%}
+  .hero-page{margin-left:-16px;width:calc(100% + 32px);padding:44px 20px 40px}
+  .corps>section,.page-home .corps>section:nth-of-type(even):not(.cta){padding:52px 20px;margin:0 -16px;width:calc(100% + 32px)}
+  .chiffres,.marquee,.cta{margin-left:-16px;width:calc(100% + 32px)}
+  .cta{padding:52px 20px}
+  .chiffres li{padding:24px 18px}
+  .equipements,.galerie{grid-template-columns:1fr}
+  .galerie{grid-template-columns:1fr 1fr}
+}
+@media(max-width:430px){.chiffres strong{font-size:1.6rem}.hero-sur h1{font-size:2.1rem}}
