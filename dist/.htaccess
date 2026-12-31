@@ -1,0 +1,90 @@
+# Fichier généré par build.mjs : modifier content/redirections.csv ou src/htaccess.txt
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# 1. Anciennes adresses, en une seule étape vers l'adresse finale en https
+RewriteRule ^fr/home/?$ https://golfbusiness-school.com/fr/ [R=301,L]
+RewriteRule ^fr/home-test-2/?$ https://golfbusiness-school.com/fr/ [R=301,L]
+RewriteRule ^fr/landing-meta-ads/?$ https://golfbusiness-school.com/fr/sport-etudes-golf/ [R=301,L]
+RewriteRule ^fr/newsletterffgolf/?$ https://golfbusiness-school.com/fr/live-webinar-jpo/ [R=301,L]
+RewriteRule ^fr/affiches2025/?$ https://golfbusiness-school.com/fr/live-webinar-jpo/ [R=301,L]
+RewriteRule ^fr/landing-annee-preparatoire/?$ https://golfbusiness-school.com/fr/lannee-preparatoire/ [R=301,L]
+RewriteRule ^fr/the-golf-program/?$ https://golfbusiness-school.com/fr/programme-golf/ [R=301,L]
+RewriteRule ^fr/le-campus-de-paris-2/?$ https://golfbusiness-school.com/fr/campus-golf-roissy/ [R=301,L]
+RewriteRule ^fr/adn-de-lecole-2/?$ https://golfbusiness-school.com/fr/ecole/ [R=301,L]
+RewriteRule ^fr/le-parcours-international-2/?$ https://golfbusiness-school.com/fr/parcours-international/ [R=301,L]
+RewriteRule ^fr/le-parcours-academique-2/?$ https://golfbusiness-school.com/fr/le-parcours-academique/ [R=301,L]
+RewriteRule ^fr/brochure/?$ https://golfbusiness-school.com/fr/telecharger-la-brochure/ [R=301,L]
+RewriteRule ^the-academic-journey-2/?$ https://golfbusiness-school.com/usa-golf-preparatory-year/ [R=301,L]
+RewriteRule ^the-academic-journey-3/?$ https://golfbusiness-school.com/usa-golf-preparatory-year/ [R=301,L]
+RewriteRule ^the-academic-journey-4/?$ https://golfbusiness-school.com/golf-english-camp/ [R=301,L]
+RewriteRule ^leaflet/?$ https://golfbusiness-school.com/download-the-brochure/ [R=301,L]
+RewriteRule ^en/the-academic-journey/?$ https://golfbusiness-school.com/the-academic-journey/ [R=301,L]
+RewriteRule ^en/the-sports-course/?$ https://golfbusiness-school.com/the-golf-program/ [R=301,L]
+RewriteRule ^le-parcours-academique/?$ https://golfbusiness-school.com/fr/le-parcours-academique/ [R=301,L]
+RewriteRule ^le-parcours-sportif/?$ https://golfbusiness-school.com/fr/programme-golf/ [R=301,L]
+RewriteRule ^telecharger-la-brochure/?$ https://golfbusiness-school.com/fr/telecharger-la-brochure/ [R=301,L]
+RewriteRule ^nos-offres-dalternance/?$ https://golfbusiness-school.com/fr/alternance-golf/ [R=301,L]
+RewriteRule ^nos-offres-dalternance/.*/?$ https://golfbusiness-school.com/fr/alternance-golf/ [R=301,L]
+RewriteRule ^notre-offres-dalternance/.*/?$ https://golfbusiness-school.com/fr/alternance-golf/ [R=301,L]
+RewriteRule ^sitemap_index\.xml/?$ https://golfbusiness-school.com/sitemap.xml [R=301,L]
+RewriteRule ^wp-sitemap\.xml/?$ https://golfbusiness-school.com/sitemap.xml [R=301,L]
+RewriteRule ^page-sitemap\.xml/?$ https://golfbusiness-school.com/sitemap.xml [R=301,L]
+RewriteRule ^post-sitemap\.xml/?$ https://golfbusiness-school.com/sitemap.xml [R=301,L]
+RewriteRule ^fr/bonjour-tout-le-monde/?$ - [G,L]
+RewriteRule ^fr/article-test-2/?$ - [G,L]
+RewriteRule ^fr/1280-2/?$ - [G,L]
+RewriteRule ^category/.*/?$ - [G,L]
+RewriteRule ^fr/category/.*/?$ - [G,L]
+RewriteRule ^author/.*/?$ - [G,L]
+RewriteRule ^fr/author/.*/?$ - [G,L]
+RewriteRule ^feed/?$ - [G,L]
+RewriteRule ^fr/feed/?$ - [G,L]
+RewriteRule ^comments/feed/?$ - [G,L]
+RewriteRule ^category-sitemap\.xml/?$ - [G,L]
+RewriteRule ^author-sitemap\.xml/?$ - [G,L]
+
+# 2. https et sans www, en une seule étape
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://golfbusiness-school.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://golfbusiness-school.com%{REQUEST_URI} [R=301,L]
+
+# 3. /index.html vers l'adresse propre
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?]
+RewriteRule ^ https://golfbusiness-school.com/%1 [R=301,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 10 minutes"
+ExpiresByType text/css "access plus 7 days"
+ExpiresByType text/javascript "access plus 7 days"
+ExpiresByType application/javascript "access plus 7 days"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/svg+xml "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType video/mp4 "access plus 1 month"
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

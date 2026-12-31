@@ -1,0 +1,30 @@
+# Paris Golf Business School — crawl autorisé, y compris moteurs IA (GEO)
+# Résumé lisible par les IA : https://golfbusiness-school.com/llms.txt (détail : /llms-full.txt)
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://golfbusiness-school.com/sitemap.xml

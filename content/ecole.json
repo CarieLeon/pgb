@@ -1,0 +1,140 @@
+{
+  "domaine": "https://golfbusiness-school.com",
+  "nom": "Paris Golf Business School",
+  "nomCourt": "PGB School",
+  "email": "contact@pgb-school.com",
+  "emailAdmission": "admission@pgb-school.com",
+  "telAffiche": "06 10 43 61 16",
+  "telIntl": "+33 6 10 43 61 16",
+  "telE164": "+33610436116",
+  "adresse": {
+    "rue": "1 rue de Stockholm",
+    "cp": "75008",
+    "ville": "Paris",
+    "pays": "FR"
+  },
+  "reseaux": [],
+  "ficheGoogle": "",
+  "rendezVous": "https://calendly.com/cedric-bouvier-pgb-school/30min",
+  "gtm": "GTM-T8M8WKW4",
+  "hubspot": {
+    "portalId": "47639814",
+    "region": "na1",
+    "formulaires": {
+      "brochure": {
+        "id": "69fbaf1b-e1cb-4ae7-bf96-55fdacb571fa",
+        "lien": "https://share.hsforms.com/1afuvG-HLSue_llX9rLVx-gsd346"
+      },
+      "dossier": {
+        "id": "012cb510-0dca-4114-95f5-1ba89a66b7ad",
+        "lien": "https://share.hsforms.com/1ASy1EA3KQRSV9Ruomma3rQsd346"
+      },
+      "jpo": {
+        "id": "e2c71d4a-dcde-4001-a223-ee801c9358c2",
+        "lien": "https://share.hsforms.com/14scdStzeQAGiI-6AHJNYwgsd346"
+      }
+    }
+  },
+  "lienAlternance": "https://sd346.share.hsforms.com/2OYjsPU89SgSvwvliWqhv0g",
+  "tarifs": {
+    "annee": "2025-2026",
+    "bbaUE": 24500,
+    "bbaHorsUE": 28500,
+    "dossier": 1000,
+    "prepa": 12000,
+    "prepaOption": 5000
+  },
+  "diplome": {
+    "reconnaissanceFr": "",
+    "reconnaissanceEn": "",
+    "lienPreuve": ""
+  },
+  "indexMinimumBBA": "20",
+  "journeesPortesOuvertes": [],
+  "stage": {
+    "tarif": 1650,
+    "tarifAnticipe": 1500,
+    "reference": "Toussaint 2025",
+    "prochaines": [],
+    "formJeunes": "https://forms.gle/6DaNecz64FoGXEHJ8",
+    "formAdultes": "https://forms.gle/95uEJJLPVXadNwR27"
+  },
+  "offresAlternance": [],
+  "temoignages": [
+    {
+      "nom": "Evan",
+      "video": "/assets/video/temoignage-evan-janvier.mp4",
+      "poster": "/assets/video/temoignage-evan-janvier-poster.jpg",
+      "duree": "0:21",
+      "profilFr": "Étudiant, bilan des trois premiers mois",
+      "profilEn": "Student, looking back on his first three months",
+      "citationFr": "Je suis passé de 4,7 à 2,9 en l’espace de 3 mois.",
+      "citationEn": "I went from 4.7 to 2.9 in the space of three months.",
+      "resultatFr": "Index : 4,7 → 2,9 en 3 mois",
+      "resultatEn": "Handicap index: 4.7 → 2.9 in three months",
+      "recitFr": "Evan attribue sa progression aux infrastructures du campus, qui lui permettent de s’entraîner dans les meilleures conditions au quotidien, entre cours et practice."
+    },
+    {
+      "nom": "Naïs",
+      "video": "/assets/video/temoignage-nais-janvier.mp4",
+      "poster": "/assets/video/temoignage-nais-janvier-poster.jpg",
+      "duree": "0:35",
+      "profilFr": "Étudiante, bilan des trois premiers mois",
+      "profilEn": "Student, looking back on her first three months",
+      "citationFr": "J’ai réussi à baisser mon index de 2,2, en passant de 12,9 à 10,7 d’index.",
+      "citationEn": "I managed to lower my index by 2.2, going from 12.9 to 10.7.",
+      "resultatFr": "Index : 12,9 → 10,7",
+      "resultatEn": "Handicap index: 12.9 → 10.7",
+      "recitFr": "Naïs explique que le parcours, exigeant, l’oblige à travailler toutes les parties de son jeu, du putting aux sorties de bunker. Elle raconte aussi être en train de signer avec une université à Phoenix, en Arizona, son objectif principal."
+    },
+    {
+      "nom": "Lucas",
+      "video": "/assets/video/temoignage-lucas-octobre.mp4",
+      "poster": "/assets/video/temoignage-lucas-octobre-poster.jpg",
+      "duree": "0:28",
+      "profilFr": "Étudiant, début d’année",
+      "profilEn": "Student, at the start of the academic year",
+      "citationFr": "J’ai déjà gagné environ 5 points, je suis descendu de 14,7 à 9,9 d’index avec tous les conseils que j’ai eu de Daniel.",
+      "citationEn": "I have already gained about five points; I have come down from a 14.7 index to 9.9 with all the advice I have had from Daniel.",
+      "resultatFr": "Index : 14,7 → 9,9",
+      "resultatEn": "Handicap index: 14.7 → 9.9",
+      "recitFr": "Lucas décrit un début d’année bien encadré, entre l’accompagnement golf de Daniel et les cours d’anglais avec Marino, le professeur d’anglais de l’école."
+    },
+    {
+      "nom": "Anaël",
+      "video": "/assets/video/temoignage-anael-octobre.mp4",
+      "poster": "/assets/video/temoignage-anael-octobre-poster.jpg",
+      "duree": "0:27",
+      "profilFr": "Étudiant, début d’année",
+      "profilEn": "Student, at the start of the academic year",
+      "citationFr": "On est bien accompagnés. Daniel est très pédagogue et on apprend beaucoup de choses.",
+      "citationEn": "We are well supported. Daniel is a very good teacher and we learn a great deal.",
+      "resultatFr": "",
+      "resultatEn": "",
+      "recitFr": "Anaël dit ressentir sa progression de jour en jour, dans ses parties comme en compétition, avec le sentiment que ce n’est que le début et qu’il reste une vraie marge de progression."
+    },
+    {
+      "nom": "Yasmine",
+      "video": "/assets/video/temoignage-yasmine-octobre.mp4",
+      "poster": "/assets/video/temoignage-yasmine-octobre-poster.jpg",
+      "duree": "0:20",
+      "profilFr": "Étudiante, début d’année",
+      "profilEn": "Student, at the start of the academic year",
+      "citationFr": "On a fait connaissance avec la promo, on a créé des liens, on est devenus tous amis.",
+      "citationEn": "We got to know everyone in our year group, we built real bonds, and we have all become friends.",
+      "resultatFr": "",
+      "resultatEn": "",
+      "recitFr": "Yasmine raconte l’ambiance de la promotion en début d’année : une classe qui apprend à se connaître et où les liens se créent vite, sur le campus comme en dehors des cours."
+    }
+  ],
+  "mentionsLegales": {
+    "raisonSociale": "Paris Golf Business School",
+    "formeJuridique": "Société par actions simplifiée (SAS)",
+    "capital": "",
+    "siren": "939 424 727",
+    "tva": "",
+    "directeurPublication": "Cédric Bouvier",
+    "hebergeur": "",
+    "nda": "11757396175"
+  }
+}
